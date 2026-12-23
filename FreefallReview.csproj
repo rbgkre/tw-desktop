@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AnalysisModeSecurity>All</AnalysisModeSecurity>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets/TW.ico</ApplicationIcon>
+    <RootNamespace>FreefallReview</RootNamespace>
+    <Nullable>annotations</Nullable>
+    <UseAppHost Condition="'$(RuntimeIdentifier)' == ''">false</UseAppHost>
+    <AssemblyName>TW</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Docs/Freefall-0.3.0.sha256" LogicalName="TW.vendor.sha256" />
+    <Compile Remove="Tests/**" />
+    <None Remove="Assets/*" />
+    <Resource Include="Assets/Nebula.png;Assets/TW.ico;Assets/TW.png" />
+    <Content Include="Assets/Galaxy.mp4" Condition="Exists('Assets/Galaxy.mp4')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

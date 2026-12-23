@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+.env
+*.userkey
+settings.json
+activity.json
+*.log
