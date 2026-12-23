@@ -1,5 +1,16 @@
 # TW Desktop
 
+**Windows only (x64) | Arabic + English | Experimental preview**
+
+## Quick start / بداية سريعة
+
+1. [Download the complete source ZIP](https://github.com/rbgkre/tw-desktop/releases/download/v0.8.1-preview/TW-08-Public-Source.zip) and extract it.
+2. Install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and the official Freefall client separately.
+3. Follow the build instructions below, then try a simple local command as a standard Windows user.
+
+**لويندوز فقط:** حمّل المصدر الكامل وفك الضغط، وثبّت المتطلبات ثم اتبع خطوات البناء أدناه. المشروع تجريبي وغير مكتمل.
+
+
 An independent, experimental bilingual Windows desktop interface for voice and text requests, built in C# / WPF and integrating the upstream [Freefall](https://github.com/walidboulanouar/freefall) Windows client. Not an official Freefall or OpenAI product.
 
 ## Status
