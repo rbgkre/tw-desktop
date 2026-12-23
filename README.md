@@ -1,63 +1,93 @@
+<p align="center"><img src="TW.png" alt="TW original logo" width="140"></p>
+
 # TW Desktop
 
-After roughly eight iterations, this is the final result we were able to reach with our current experience. It is a starting point for future contributors, not a finished release.
-
-بعد نحو ثماني نسخ من التطوير، هذه هي النتيجة النهائية التي استطعنا الوصول إليها بحدود خبرتنا الحالية. وهي نقطة بداية لمن سيكمل المشروع، وليست إصدارًا مكتملًا.
-
+**v0.8.1-preview (TW-08 ImageFix) · Windows x64 only · C# / WPF · Arabic + English · MIT**
 
 > [!WARNING]
-> **Developer preview only. NOT suitable for real-world or everyday use.** This unfinished source is provided for development, review and improvement, not as a ready-to-use product.
+> **DEVELOPERS ONLY — NOT USABLE AS A CONSUMER PRODUCT.** This is unfinished experimental source code for inspection, development and improvement. It is not suitable for real-world or everyday use, and no future release or maintenance schedule is promised.
 >
-> **للمطورين فقط. هذه النسخة غير صالحة للاستخدام الفعلي أو اليومي.** الكود منشور للتطوير والمراجعة والتحسين، وليس كبرنامج جاهز للاستخدام.
+> **للمطورين فقط: النسخة الثامنة غير صالحة للاستخدام الفعلي أو اليومي.** المشروع غير مكتمل، ولا يوجد وعد بإصدارات جديدة.
 
+An independent experiment in a bilingual Windows desktop assistant for voice and text, integrating the separately installed [Freefall](https://github.com/walidboulanouar/freefall) client. It is not an official Freefall or OpenAI product.
 
-**Windows only (x64) | Arabic + English | Experimental preview**
+**[Current source — v0.8.1-preview](https://github.com/rbgkre/tw-desktop/releases/tag/v0.8.1-preview)** · **[Historical archive — versions 01–07](https://github.com/rbgkre/tw-desktop/releases/tag/v0.7.0-history)** · **[License](LICENSE)**
 
-## Quick start / بداية سريعة
+## Original vision (not delivered yet)
 
-1. [Download the complete source ZIP](https://github.com/rbgkre/tw-desktop/releases/download/v0.8.1-preview/TW-08-Public-Source.zip) and extract it.
-2. Install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and the official Freefall client separately.
-3. Follow the build instructions below, then try a simple local command as a standard Windows user.
+The ambition was to build a lightweight, fast and dependable Windows assistant that understands natural Arabic and English, accepts voice and text, opens applications, writes and interacts with the desktop, and helps with programming. Users would be free to choose their AI provider and model, while retaining control over what the assistant does. The long-term direction was practical accessibility and helpful automation, not just opening applications.
 
-**لويندوز فقط:** حمّل المصدر الكامل وفك الضغط، وثبّت المتطلبات ثم اتبع خطوات البناء أدناه. المشروع تجريبي وغير مكتمل.
+This is the original intent, not a feature promise, roadmap or commitment to a future release. The current implementation falls short of this vision.
 
+## What TW explores
 
-An independent, experimental bilingual Windows desktop interface for voice and text requests, built in C# / WPF and integrating the upstream [Freefall](https://github.com/walidboulanouar/freefall) Windows client. Not an official Freefall or OpenAI product.
+- Arabic and English desktop interface, voice and text requests.
+- Configurable provider and model, local command previews, settings and activity log.
+- A programming workspace and an interface for desktop tasks through Freefall.
+- Explicit confirmation gates and cancellation for supported operations.
 
-## Status
+These are experimental components, not guarantees of working functionality.
 
-TW-08 ImageFix is an **experimental preview**, not a production-ready or digitally signed application. A hosted Windows test verified the main window, four Arabic tabs, local preview, rejection/cancellation, and clean shutdown. The settings selection/save test did not complete; microphone and live model execution are not verified. No API keys or user records are shipped.
+<details>
+<summary>Original visual identity</summary>
 
-## Build from source
+![TW original nebula visual asset](Nebula.png)
 
-- Windows x64, [.NET 8 Desktop Runtime / SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
-- For desktop tasks, install the official [Freefall v0.3.0 client](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0) separately. Freefall is not bundled here.
-- Open `FreefallReview.csproj` with a compatible .NET development environment, or publish on Windows: `dotnet publish FreefallReview.csproj -c Release -r win-x64 --self-contained false`.
-- Run as a standard user, not Administrator. Never disable endpoint security to run this software.
-- Configure your own provider key only in the application settings. Do not share credentials. Screen/audio requests may send data to the configured provider; check its policies and costs.
-- Start with local, non-sensitive commands and previews. Some operations need explicit confirmation. Use the Stop button to cancel; it does not undo previous actions.
+This is the project's original visual theme, not a screenshot of completed functionality.
+</details>
 
-## Contributing
+## Current status and known limitations
 
-Fork the repository, make changes in your own branch, and share improvements via pull requests. Preserve approval gates and avoid collecting personal data or secrets. If reporting a problem, include reproduction steps and sanitized logs, not keys, screenshots of private content, or credentials.
+| Area | Status |
+| --- | --- |
+| Launch and basic navigation | Main window, four Arabic tabs, local preview, rejection, cancellation and clean shutdown verified in a hosted Windows test. |
+| Microphone | Worked in the creator's local trial; full voice behavior has not been independently verified. |
+| Command understanding | **Unreliable across command types.** The selected model often fails to understand ordinary requests, including typing. A basic calculator launch worked in the creator's trial; this is not evidence that other commands work reliably. |
+| Settings and model changes | The selection/save test did not complete. Persistence and live provider/model execution are not fully verified. |
+| Readiness | Unsigned, unfinished developer preview; not a stable or consumer-ready application. |
+
+Security checks do not guarantee safety. No API keys or user records are shipped. Do not disable security protections or run as Administrator.
+
+## Developer quick start (Windows only)
+
+1. [Download the full source archive](https://github.com/rbgkre/tw-desktop/releases/download/v0.8.1-preview/TW-08-Public-Source.zip), which contains the complete source tree and media assets. Extract it into a separate development folder. The repository's automatic source ZIP does not contain the entire project.
+2. Install the official [.NET 8 Desktop Runtime / SDK](https://dotnet.microsoft.com/download/dotnet/8.0) for Windows x64. For desktop tasks, install the official [Freefall v0.3.0 client](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0) separately; it is not bundled.
+3. Inspect the source in your development environment. Developers can build on Windows using the project file `FreefallReview.csproj` and the command below. Test only in a controlled development environment as a standard user.
+
+```powershell
+dotnet publish FreefallReview.csproj -c Release -r win-x64 --self-contained false
+```
+
+If investigating integrations, use your own authorized provider credentials only in settings, never share them. Screen/audio requests may send data to the configured provider; review its policies and costs. Start with local, non-sensitive previews. The Stop button cancels supported work, but does not undo previous actions.
+
+## Development history
+
+The [historical source archive](https://github.com/rbgkre/tw-desktop/releases/tag/v0.7.0-history) contains separate folders and READMEs for the seven earlier checkpoints, with shared visual assets stored once. They predate later corrections and are for reference only.
+
+| Version | Main change |
+| --- | --- |
+| 01 | Initial development checkpoint. |
+| 02 | Preferences, Arabic main window and application catalog. |
+| 03 | Client integration, settings and keyboard shortcuts. |
+| 04 | Initial programming core. |
+| 05 | Programming view and Windows policy integration. |
+| 06 | Review checkpoint; application code unchanged from 05. |
+| 07 | Navigation, settings and programming UI refinements. |
+| 08 | Current developer preview, including startup image corrections. |
+
+## Contributions and community
+
+Anyone interested in the project is welcome to download the full source, create a separate fork, and improve it under the MIT License. [Report issues](https://github.com/rbgkre/tw-desktop/issues) or [submit a pull request](https://github.com/rbgkre/tw-desktop/pulls) if you wish. Include expected and actual behavior, reproduction steps, Windows version and sanitized errors. Preserve approval gates and never share credentials or private screenshots. There is no commitment to future releases or response times.
 
 ## License and attribution
 
-The TW source is released under the MIT License. See `LICENSE`. Freefall is a separate MIT-licensed project by its upstream contributors; see [the upstream repository](https://github.com/walidboulanouar/freefall) for its license and credits. No upstream binary or provider credential is included.
-
----
-
-واجهة تجريبية عربية وإنجليزية لويندوز. الكود مفتوح للتطوير والمساهمة، لكن الوظائف غير المختبرة موضحة أعلاه. لا تشغّلها بصلاحيات المسؤول ولا تشارك مفاتيح API أو سجلات شخصية.
-
+TW source is released under the [MIT License](LICENSE). Freefall is a separate MIT-licensed project by its upstream contributors; see [its repository](https://github.com/walidboulanouar/freefall) for its own license and credits. No upstream binary or provider credential is included.
 
 ## A note from the creators
 
-This is an unfinished project, and there is still a lot to improve. We did our best with the limited experience we had, and this is as far as we have been able to take it. We are sharing our work openly in the hope that others will continue it, improve it, and create new versions in the future.
+After roughly eight iterations, this is the final result we were able to reach with our current experience. It remains unfinished and has a lot of room for improvement. We did our best and are sharing it openly in the hope that others will continue it and create better versions in the future.
 
-هذا المشروع غير مكتمل، ولا يزال ينقصه الكثير. بذلنا جهدنا وسوينا اللي علينا بحدود خبرتنا، وهذه هي النتيجة التي وصلنا إليها. نشرناه مفتوح المصدر على أمل أن يكمل الآخرون تطويره ويخرجون منه نسخًا أفضل مستقبلًا.
-
-**Download the full source:** [TW-08-Public-Source.zip](https://github.com/rbgkre/tw-desktop/releases/tag/v0.8.1-preview) (includes the complete project and media assets).
-
+بعد نحو ثماني نسخ من التطوير، هذه هي النتيجة التي استطعنا الوصول إليها بحدود خبرتنا الحالية. المشروع غير مكتمل ولا يزال ينقصه الكثير. بذلنا جهدنا وسوينا اللي علينا، ونشرناه مفتوح المصدر على أمل أن يكمل الآخرون تطويره مستقبلًا.
 
 ## Thanks and appreciation / شكر وتقدير
 
