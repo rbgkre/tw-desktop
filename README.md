@@ -53,7 +53,7 @@ These identifiers reflect the original configuration, not a guarantee that every
 
 ## Creator’s personal hypothesis
 
-I believe a suitable paid AI model (for example, OpenAI GPT) or a locally hosted AI model could potentially understand commands substantially better than many of the free models we tried and provide a more reliable experience in TW. Model choice may be part of the problem, alongside the implementation itself. This is my personal hypothesis, not a verified result: paid and local model alternatives were not verified in TW, and better performance is not guaranteed. I leave this direction open for anyone interested in experimenting further.
+I believe a suitable higher-capability paid model (for example, a comparable high-end model from OpenAI GPT, Anthropic Claude or Google Gemini) or a locally hosted model (for example, a capable instruction-tuned Qwen or Llama variant, sized for the available hardware) could potentially understand commands substantially better than many of the free models we tried and provide a more reliable experience in TW. Model choice may be part of the problem, alongside the implementation itself. This is my personal hypothesis, not a verified result: paid and local model alternatives were not verified in TW, and better performance is not guaranteed. I leave this direction open for anyone interested in experimenting further.
 
 ## Current status and known limitations
 
