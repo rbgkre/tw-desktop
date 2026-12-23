@@ -28,13 +28,11 @@ This is the original intent, not a feature promise, roadmap or commitment to a f
 
 These are experimental components, not guarantees of working functionality.
 
-<details>
-<summary>Original visual identity</summary>
+## Original visual identity
 
-![TW original nebula visual asset](Nebula.png)
+<p align="center"><img src="Nebula.png" alt="TW original nebula visual asset" width="540"></p>
 
-This is the project's original visual theme, not a screenshot of completed functionality.
-</details>
+*Original visual theme from the project assets; not a screenshot of completed functionality.*
 
 ## AI model experiments — unsuccessful
 
