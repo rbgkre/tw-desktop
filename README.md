@@ -36,6 +36,21 @@ These are experimental components, not guarantees of working functionality.
 This is the project's original visual theme, not a screenshot of completed functionality.
 </details>
 
+## AI model experiments — unsuccessful
+
+The project explored Google Gemini and OpenRouter for command interpretation. The effort did not achieve reliable command understanding or dependable desktop operation. In the creator’s own trials, the free OpenRouter options in particular failed to provide a workable experience with TW. The available model choices in this snapshot are:
+
+| Provider | Model identifier in source |
+| --- | --- |
+| Google Gemini | `gemini-3.5-flash-lite` |
+| OpenRouter | `openrouter/free` |
+| OpenRouter | `google/gemma-3-27b-it:free` |
+| OpenRouter | `qwen/qwen2.5-vl-72b-instruct:free` |
+
+These identifiers reflect the original configuration, not a guarantee that every option was successfully tested, remains available, or works with TW. The overall attempt was unsuccessful; this is not a claim that the providers or models themselves are inherently defective.
+
+
+
 ## Current status and known limitations
 
 | Area | Status |
@@ -47,6 +62,13 @@ This is the project's original visual theme, not a screenshot of completed funct
 | Readiness | Unsigned, unfinished developer preview; not a stable or consumer-ready application. |
 
 Security checks do not guarantee safety. No API keys or user records are shipped. Do not disable security protections or run as Administrator.
+
+## Test environments and security checks
+
+- **Hosted Windows (GitHub Actions):** Windows x64 with .NET 8; the corrected preview passed nine basic UI and execution checks, including launch, tab navigation, local preview, rejection, cancellation and clean shutdown. Settings/model selection and complete live automation were not verified.
+- **Local Windows:** Microsoft Defender scanned the earlier security-review ZIP and its extracted files with no threats reported. The creator later opened the corrected preview after installing .NET 8 Desktop Runtime and confirmed microphone input and basic calculator launch; model command understanding remained unreliable.
+- **Linux cloud environment:** used for source preparation and packaging, not native Windows application execution.
+- **Security review:** Microsoft Defender reported no threats for the corrected preview during the hosted Windows test. These limited scans and tests do not establish that the software is secure, fully functional or fit for production. The preview remains unsigned and for developers only.
 
 ## Developer quick start (Windows only)
 
