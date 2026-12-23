@@ -63,13 +63,6 @@ These identifiers reflect the original configuration, not a guarantee that every
 
 Security checks do not guarantee safety. No API keys or user records are shipped. Do not disable security protections or run as Administrator.
 
-## Test environments and security checks
-
-- **Hosted Windows (GitHub Actions):** Windows x64 with .NET 8; the corrected preview passed nine basic UI and execution checks, including launch, tab navigation, local preview, rejection, cancellation and clean shutdown. Settings/model selection and complete live automation were not verified.
-- **Local Windows:** Microsoft Defender scanned the earlier security-review ZIP and its extracted files with no threats reported. The creator later opened the corrected preview after installing .NET 8 Desktop Runtime and confirmed microphone input and basic calculator launch; model command understanding remained unreliable.
-- **Linux cloud environment:** used for source preparation and packaging, not native Windows application execution.
-- **Security review:** Microsoft Defender reported no threats for the corrected preview during the hosted Windows test. These limited scans and tests do not establish that the software is secure, fully functional or fit for production. The preview remains unsigned and for developers only.
-
 ## Developer quick start (Windows only)
 
 1. [Download the full source archive](https://github.com/rbgkre/tw-desktop/releases/download/v0.8.1-preview/TW-08-Public-Source.zip), which contains the complete source tree and media assets. Extract it into a separate development folder. The repository's automatic source ZIP does not contain the entire project.
