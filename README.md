@@ -111,3 +111,10 @@ After roughly eight iterations, this is the final result we were able to reach w
 Our sincere thanks and appreciation to everyone who contributes to this project in the future, improves it, fixes its shortcomings, or builds something better from it. We appreciate every contribution, big or small.
 
 خالص الشكر والتقدير لكل من سيعمل على تطوير هذا المشروع مستقبلًا، ويساهم في تحسينه وإصلاح نواقصه أو بناء نسخ أفضل منه. نقدّر كل مساهمة مهما كانت بسيطة.
+
+
+---
+
+> *We may not have reached our destination, but we documented the journey for those who will carry it forward.*
+>
+> قد لا نكون وصلنا للوجهة، لكننا وثّقنا الطريق لمن يكمل.
