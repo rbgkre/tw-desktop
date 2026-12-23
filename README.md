@@ -1,5 +1,16 @@
 # TW Desktop
 
+After roughly eight iterations, this is the final result we were able to reach with our current experience. It is a starting point for future contributors, not a finished release.
+
+بعد نحو ثماني نسخ من التطوير، هذه هي النتيجة النهائية التي استطعنا الوصول إليها بحدود خبرتنا الحالية. وهي نقطة بداية لمن سيكمل المشروع، وليست إصدارًا مكتملًا.
+
+
+> [!WARNING]
+> **Developer preview only. NOT suitable for real-world or everyday use.** This unfinished source is provided for development, review and improvement, not as a ready-to-use product.
+>
+> **للمطورين فقط. هذه النسخة غير صالحة للاستخدام الفعلي أو اليومي.** الكود منشور للتطوير والمراجعة والتحسين، وليس كبرنامج جاهز للاستخدام.
+
+
 **Windows only (x64) | Arabic + English | Experimental preview**
 
 ## Quick start / بداية سريعة
@@ -46,3 +57,10 @@ This is an unfinished project, and there is still a lot to improve. We did our b
 هذا المشروع غير مكتمل، ولا يزال ينقصه الكثير. بذلنا جهدنا وسوينا اللي علينا بحدود خبرتنا، وهذه هي النتيجة التي وصلنا إليها. نشرناه مفتوح المصدر على أمل أن يكمل الآخرون تطويره ويخرجون منه نسخًا أفضل مستقبلًا.
 
 **Download the full source:** [TW-08-Public-Source.zip](https://github.com/rbgkre/tw-desktop/releases/tag/v0.8.1-preview) (includes the complete project and media assets).
+
+
+## Thanks and appreciation / شكر وتقدير
+
+Our sincere thanks and appreciation to everyone who contributes to this project in the future, improves it, fixes its shortcomings, or builds something better from it. We appreciate every contribution, big or small.
+
+خالص الشكر والتقدير لكل من سيعمل على تطوير هذا المشروع مستقبلًا، ويساهم في تحسينه وإصلاح نواقصه أو بناء نسخ أفضل منه. نقدّر كل مساهمة مهما كانت بسيطة.
